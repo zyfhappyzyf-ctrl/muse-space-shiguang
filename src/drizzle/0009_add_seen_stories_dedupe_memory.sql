@@ -1,0 +1,6 @@
+CREATE TABLE seen_stories (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  source_url TEXT NOT NULL UNIQUE,
+  title_key TEXT NOT NULL DEFAULT '',
+  seen_at INTEGER NOT NULL
+);

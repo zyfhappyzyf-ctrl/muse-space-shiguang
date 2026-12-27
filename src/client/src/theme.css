@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  /* 米白纸面：现代杂志（新闻）与日系文艺（慢读）共用同一张纸 */
+  --bg: #faf6ee;
+  --surface: #fffdf8;
+  --text: #1c1917;
+  --dim: #7a7264;
+  --border: #e6ddcb;
+  --accent: #b3352b;
+  --on-accent: #ffffff;
+  /* 无图条目的纯文字封面色块与多视角小卡片底色 */
+  --tint: #f1e8d5;
+  --tint-2: #e9dfc9;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171410;
+    --surface: #201c16;
+    --text: #ede6d8;
+    --dim: #a79c8a;
+    --border: #37301f;
+    --accent: #e0655a;
+    --on-accent: #1a0f0e;
+    --tint: #262017;
+    --tint-2: #2e2718;
+  }
+}
+
+.font-serif-cn {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+}
+.font-serif-en {
+  font-family: Georgia, "Times New Roman", "Noto Serif SC", serif;
+}
+
+/* 累积信息流（每板块最近 7 天、约 70 篇）：屏外文章跳过渲染，
+   滚动到附近才画，翻历史不卡。auto 让浏览器记住真实高度防跳版。 */
+.feed-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}
+.feed-item-sm {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
+
+/* 慢读的竖排小字点缀 */
+.vertical-text {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.35em;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}

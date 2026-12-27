@@ -1,0 +1,8 @@
+{
+  "description": "A daily paper in two boards: 新闻 split 国内/国外 (AI mixed in, tilted by reading interest, overseas sources for foreign news with Chinese translation and multi-perspective cards) and 慢读 long-form reading (70% domestic / 30% overseas). Magazine layout with article photos, text covers when an article has none.",
+  "entry": "client/dist/index.html",
+  "name": "拾光",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "shi-shi-xin-wen"
+}
